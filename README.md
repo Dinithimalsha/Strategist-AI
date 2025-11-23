@@ -13,20 +13,20 @@ Strategist.AI is not just a dashboard - it's a **cognitive teammate** that liste
 
 ## 🚀 Features
 
-### ✅ Real-Time Telemetry Analysis
+### Real-Time Telemetry Analysis
 - **UDP Data Ingestion:** Receives and decodes F1 23/24 telemetry at 20Hz
 - **Fuel Strategy:** Tracks consumption, calculates race fuel range
 - **Tire Strategy:** Wear prediction, degradation analysis, optimal pit windows
 - **Race Context:** Tracks position, gaps, opponent pace
 
-### ✅ The Pit Wall - Modern Web Dashboard
+### The Pit Wall - Modern Web Dashboard
 - **Dark Glassmorphism UI:** Stunning, futuristic interface with blur effects
 - **Live Telemetry Cards:** Session info, position, speed
 - **Circular Fuel Gauge:** Dynamic colors (Green→Gold→Red) based on fuel state
 - **4-Tire Wear Visualization:** SVG tire representation with color-coded wear
 - **Real-Time WebSocket:** <50ms latency from car to UI
 
-### ✅ Voice Interface (Two-Way Communication)
+### Voice Interface (Two-Way Communication)
 **Output (TTS):**
 - Priority-based audio (Critical overrides cooldown)
 - Automatic strategy advice ("Gap closing, prepare to defend")
@@ -42,7 +42,7 @@ Strategist.AI is not just a dashboard - it's a **cognitive teammate** that liste
   - "Should I pit?" → Strategic recommendation
   - "Box this lap" → Acknowledgment
 
-### ✅ Advanced Strategic Intelligence
+### Advanced Strategic Intelligence
 - **Opponent Profiling:** Tracks lap times & sector performance of rivals
 - **Weather Strategy:** Rain detection, optimal tire strategy
 - **Undercut/Overcut Detection:** Alerts for strategic opportunities
@@ -289,10 +289,10 @@ python -m pytest tests/
 ```
 
 **Test Coverage:**
-- ✅ Fuel strategy (consumption tracking)
-- ✅ Tire strategy (wear prediction)
-- ✅ Audio manager (priority system, cooldown)
-- ✅ Pit strategy (undercut detection)
+- Fuel strategy (consumption tracking)
+- Tire strategy (wear prediction)
+- Audio manager (priority system, cooldown)
+- Pit strategy (undercut detection)
 
 **Total Tests:** 11 ✅ All Passing
 
